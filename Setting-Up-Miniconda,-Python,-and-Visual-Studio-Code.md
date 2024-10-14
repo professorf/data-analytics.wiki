@@ -4,7 +4,7 @@ Miniconda is a lightweight package manager that makes this easy. Unlike simply i
 
 In this setup, we’ll install Miniconda to handle the packages and environments, then install Visual Studio Code as our integrated development environment (IDE). Finally, we’ll create a virtual environment to manage the specific version of Python we’ll be using for the course.
 
-## Part 1: Installing Miniconda
+## Part 1a: Installing Miniconda
 
 A *package* is a collection of code that is usually written by someone else and shared with the development community, and it performs a useful function such as data storage, analysis, or visualization. A *package manager* makes a package accessible to your code and manages any updates made by the package developer. Python has two popular package managers: Pip and Conda. Conda is more flexible, as it allows you to manage both Python packages and system-level dependencies.
 
@@ -15,10 +15,20 @@ We'll be installing a version of Conda called Miniconda, which starts with a min
 
 2. Click on the *graphical installer* appropriate for your operating system (Windows, macOS, or Linux), and follow all installation instructions (selecting all default options). 
 
-3. Run the command line app *Anaconda Prompt (miniconda3)* (how you run depends on your OS):
+## Part 1b: Testing Miniconda
+
+1. Run the command line app *Anaconda Prompt (miniconda3)* (how you run depends on your OS):
 ![image](https://github.com/user-attachments/assets/d1dcb8ac-6251-4694-a64c-06c32152c6b9)
 
-Using the command line app can be cumbersome during development and analysis. Instead, we will use the Visual Studio Code integrated development environment (IDE) and perform any package management tasks within the IDE.
+2.Type `conda init bash`, which initializes Conda for use in your terminal and in Visual Studio Code, which we'll do next. This ensures that the Conda commands will work smoothly within your system's shell.
+
+![image](https://github.com/user-attachments/assets/a76f2d94-ba35-43f4-9f06-56d7b2ae0ed7)
+
+3. Close and reopen your terminal for the changes to take effect. You can now test the installation by typing `conda list`. If you see a list of installed packages, Miniconda has been successfully installed.
+
+![image](https://github.com/user-attachments/assets/8e302c61-2cb8-43b0-b0d5-ff4a89e45e0b)
+
+Using the Miniconda command line app can be cumbersome during development and analysis. Instead, we will use the Visual Studio Code integrated development environment (IDE) and perform any package management tasks within the IDE.
 
 ## Part 2: The Visual Studio Code IDE
 
