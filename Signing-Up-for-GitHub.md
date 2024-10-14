@@ -7,9 +7,11 @@ In short, GitHub + Git = easy code management and collaboration, whether you’r
 
 # Signing Up for GitHub
 
-1. Go to https://github.com/ and sign up. Remember your username because your repository will be at https://github.com/USERNAME
+1. Go to https://github.com/ and sign up. 
 
 ![image](https://github.com/user-attachments/assets/04899e3f-0a63-417e-b5fc-3450d0e3c922)
+
+Remember your username because your repository will be at https://github.com/USERNAME
 
 If you are reading this as part of one of my classes, take a screenshot and save it as *Lastname-Firstname*-github.png
 
