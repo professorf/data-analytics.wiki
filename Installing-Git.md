@@ -4,14 +4,14 @@ Git is a free, open-source version control system that tracks changes in your co
 
 # Installing Git
 
-1. Goto https://git-scm.com/downloads and download the version appropriate for your operating system (Windows, Mac, or Linux)
+1. Go to https://git-scm.com/downloads and download the version appropriate for your operating system (Windows, MacOS, or Linux)
 ![image](https://github.com/user-attachments/assets/e9e74672-873e-43d1-a34a-d5f1f20687df)
 
-2. Install Git, selecting all the default options (NOT SHOWN)
+2. Install Git, selecting all the default options (detailed steps not shown)
 
 # Testing Git
 
-1. Run Git Bash. You should have a window that looks similar (but not exact, obviously) to:
+1. Run Git Bash (how you run it depends on your OS). You should have a window that looks similar (but not exact, obviously) to:
 ![image](https://github.com/user-attachments/assets/17af09bc-296b-42ec-bb75-bf52fcc7dc59)
 
 If you're reading this as part of one of my classes, take a screenshot of the git bash window, and save it as _Lastname-Firstname_-Git.png
