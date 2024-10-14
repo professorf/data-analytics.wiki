@@ -30,28 +30,33 @@ We'll be installing a version of Conda called Miniconda, which starts with a min
 
 Using the Miniconda command line app can be cumbersome during development and analysis. Instead, we will use the Visual Studio Code integrated development environment (IDE) and perform any package management tasks within the IDE.
 
-## Part 2: The Visual Studio Code IDE
+## Part 2a: Installing the Visual Studio Code IDE
 
 1. Goto https://code.visualstudio.com/Download
-![image-16](https://github.com/user-attachments/assets/1aa95996-5a1a-4744-a226-36bd556fd421)
+![image](https://github.com/user-attachments/assets/dd04deb4-a9fb-46d4-903e-f8d7b1f1a6a1)
 
-2. Click on the button to install the version appropriate for your operating system (Windows, Linux, or Mac) and follow all installation instructions. When finished, run the Visual Studio Code app:
-![image-17](https://github.com/user-attachments/assets/e6fc1fdd-d7fc-4bc8-bff0-d497d76a8442)
+2. Click on the button to install the version appropriate for your operating system (Windows, Linux, or MacOS) and follow all installation instructions. 
+
+## Part 2b: Testing Your Visual Studio Code Installation
+
+1. Run Visual Studio Code (how your run it depends on your OS):
+
+![image](https://github.com/user-attachments/assets/d5be673c-96b7-440a-afb6-84eb14cec521)
 
 
 ## Part 3: Setting up an Environment for Analytics
 
 1. Create a new folder named `analytics`, using your operating system's file manager; then open that folder in Visual Studio Code. Note: Your screen will look different from mine as I have been using Visual Studio Code for a while. 
-![image-18](https://github.com/user-attachments/assets/93ab6210-2795-4748-a0ff-78214ef380ed)
+![image](https://github.com/user-attachments/assets/5dc29642-acb2-4f5b-94fd-ecf57b061be3)
 
 2. Click View (menu) > Terminal (menu item). This brings up a terminal that you can use to create a conda environment, which will hold all the packages you will be using in this class.
-![image-19](https://github.com/user-attachments/assets/7bd48f3c-6ec5-444a-a85c-346fe3aad27f)
+![image](https://github.com/user-attachments/assets/7d11532b-9271-45f1-9c98-346544da58da)
 
 3. Type **conda create --name analytics python=3.12** and accept all defaults. This will create an environment named `analytics` with the latest version of python (3.12 as of the writing of this page)
-![image-20](https://github.com/user-attachments/assets/5e79e4ea-1ad6-4d33-b5c1-3213860046e1)
+![image](https://github.com/user-attachments/assets/225ba40b-6556-4874-840a-d519c3ab7e5f)
 
 4. Type **conda activate analytics**
-![image-21](https://github.com/user-attachments/assets/605c4da8-b3ad-417e-ad7f-1e5dcfbdd968)
+![image](https://github.com/user-attachments/assets/cb8ef4da-a49f-41c4-84ba-33d6deb6b051)
 
 Environments serve as dedicated spaces where you can store distinct sets of packages tailored to individual research projects. For instance, suppose you are conducting a research project on social networks. In this case, you might only need packages related to social network analysis. On the other hand, if you are working on an artificial intelligence (AI) research project, it would necessitate a different set of packages, specifically those designed for AI tasks. By using separate environments for each project, you can manage your packages more efficiently, ensuring that each project has access to the specific tools it needs without any unnecessary extras. This approach also helps prevent potential conflicts between packages required for different projects.
 
