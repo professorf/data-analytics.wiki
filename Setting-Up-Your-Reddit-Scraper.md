@@ -41,6 +41,6 @@ reddit_user_agent    = "multiplatform:SCK Scraper:v1.0 (by /u/professorf)"
 ```
 In an editor like Visual Studio Code, this would look like:
 
-![image](https://github.com/user-attachments/assets/c932c94f-d098-4fe7-a388-8fcdc876f6a3)
+![image](https://github.com/user-attachments/assets/02bb1503-8774-4381-8e04-0ef55afcf940)
 
 If you are reading this as part of one of my classes, take a screenshot and save it as *Lastname-Firstname*-reddit.png
