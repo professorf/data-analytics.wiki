@@ -1,12 +1,14 @@
-# Steps for Setting up Miniconda and Python
+Python is a powerful, flexible programming language used in everything from data analysis to web development to artificial intelligence and machine learning. Before diving into it, we need to set up a package manager that will help us manage different libraries and versions of Python across various projects.
 
-Unlike R, where you install the language first, followed by the RStudio integrated development environment, in Python we will install a package manager called Miniconda. We will then install the integrated development environment, Visual Studio Code. Finally, we will create a virtual environment and install a specific version of Python within that environment.
+Miniconda is a lightweight package manager that makes this easy. Unlike simply installing Python directly, Miniconda lets you create isolated environments, manage dependencies, and maintain clean workspaces. This ensures you can work without worrying about version conflicts or other issues. In short, it gives you control over what packages you use and when you use them.
 
-## Part 1: The MiniConda package manager
+In this setup, we’ll install Miniconda to handle the packages and environments, then install Visual Studio Code as our integrated development environment (IDE). Finally, we’ll create a virtual environment to manage the specific version of Python we’ll be using for the course.
 
-A *package* is a collection of code that is usually written by someone else and shared with the development community, and it performs a useful function such as data storage, analysis, or visualization. A *package manager* makes a package accessible to your code and manages any updates made by the package developer.
+## Part 1: Installing Miniconda
 
-Package managers for Python include Pip and Conda. Conda is more flexible and allows the installation of Pip packages. The following shows you how to install a version of Conda, Miniconda, which allows you to install packages as needed, versus Anaconda, which pre-installs many packages that you may not need.
+A *package* is a collection of code that is usually written by someone else and shared with the development community, and it performs a useful function such as data storage, analysis, or visualization. A *package manager* makes a package accessible to your code and manages any updates made by the package developer. Python has two popular package managers: Pip and Conda. Conda is more flexible, as it allows you to manage both Python packages and system-level dependencies.
+
+We'll be installing a version of Conda called Miniconda, which starts with a minimal set of packages, allowing you to install only what you need (as opposed to Anaconda, which includes many pre-installed packages).
 
 1. Goto https://docs.anaconda.com/free/miniconda/miniconda-install/ 
 ![image](https://github.com/user-attachments/assets/d760b8a0-dc58-496b-84d3-5d4dae3aaf90)
