@@ -9,7 +9,7 @@ A *package* is a collection of code that is usually written by someone else and 
 Package managers for Python include Pip and Conda. Conda is more flexible and allows the installation of Pip packages. The following shows you how to install a version of Conda, Miniconda, which allows you to install packages as needed, versus Anaconda, which pre-installs many packages that you may not need.
 
 1. Goto https://docs.anaconda.com/free/miniconda/miniconda-install/ 
-![image-14](https://github.com/user-attachments/assets/46b4bd61-20fa-41e2-8d05-305a92664572)
+![image](https://github.com/user-attachments/assets/d760b8a0-dc58-496b-84d3-5d4dae3aaf90)
 
 2. Click on the *graphical installer* appropriate for your operating system (Windows, macOS, or Linux), and follow all installation instructions. Successful installation will result in the ability to run the command line app, *Anaconda Prompt (miniconda3)*:
 ![image-15](https://github.com/user-attachments/assets/5d88956d-b17d-4836-a08e-c74e1f171b56)
