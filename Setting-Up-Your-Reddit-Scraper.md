@@ -8,7 +8,7 @@ The first step is to go to https://reddit.com and register for an account. We wi
 
 Next go to: https://www.reddit.com/prefs/apps and register your app. This requires first clicking on the **create app** button. Then
 
-    a. Give your app a name, e.g., Research Scraper
+    a. Give your app a name, e.g., SCK Scraper
     b. Describe your app, e.g., A scraper for my research on SCK
     c. Provide an about url, e.g., just use your school's url
     d. Provide a redirect url, e.g., just use your school's url
@@ -18,7 +18,7 @@ Next go to: https://www.reddit.com/prefs/apps and register your app. This requir
 
 After doing all that, click on the **create app button**. A screen will appear containing "API keys", an app's version of a username and password. The first key highlighted in yellow under the label **personal use script** is known as your *client id*. The second key, next to the label **secret**, is known as your *client secret*. 
 
-Copy and paste your client id and client secret and save it in a file. You will need this information for the code that actually scrapes your subreddit.
+Copy and paste your client id and client secret and save it in a file. You will need this information for the code that actually scrapes your subreddit. **NOTE: DO NOT USE THE CLIENT ID AND CLIENT SECRET IN THE IMAGES**
 
 ![image](https://github.com/user-attachments/assets/4c804663-1e20-4398-95b8-4db185f0f2d7)
 
@@ -42,3 +42,5 @@ reddit_user_agent    = "multiplatform:SCK Scraper:v1.0 (by /u/professorf)"
 In an editor like Visual Studio Code, this would look like:
 
 ![image](https://github.com/user-attachments/assets/c932c94f-d098-4fe7-a388-8fcdc876f6a3)
+
+If you are reading this as part of one of my classes, take a screenshot and save it as *Lastname-Firstname*-reddit.png
