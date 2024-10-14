@@ -10,7 +10,7 @@ A *package* is a collection of code that is usually written by someone else and 
 
 We'll be installing a version of Conda called Miniconda, which starts with a minimal set of packages, allowing you to install only what you need (as opposed to Anaconda, which includes many pre-installed packages).
 
-1. Goto https://docs.anaconda.com/free/miniconda/miniconda-install/ 
+1. Go to https://docs.anaconda.com/free/miniconda/miniconda-install/ 
 ![image](https://github.com/user-attachments/assets/d760b8a0-dc58-496b-84d3-5d4dae3aaf90)
 
 2. Click on the *graphical installer* appropriate for your operating system (Windows, macOS, or Linux), and follow all installation instructions (selecting all default options). 
