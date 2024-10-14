@@ -30,6 +30,8 @@ We'll be installing a version of Conda called Miniconda, which starts with a min
 
 Using the Miniconda command line app can be cumbersome during development and analysis. Instead, we will use the Visual Studio Code integrated development environment (IDE) and perform any package management tasks within the IDE.
 
+If you are reading this as part of one of my classes, take a screenshot and save it as *Lastname-Firstname*-conda.png
+
 ## Part 2a: Installing the Visual Studio Code IDE
 
 1. Goto https://code.visualstudio.com/Download
@@ -57,6 +59,8 @@ Using the Miniconda command line app can be cumbersome during development and an
 
 4. Type **conda activate analytics**
 ![image](https://github.com/user-attachments/assets/cb8ef4da-a49f-41c4-84ba-33d6deb6b051)
+
+If you are reading this as part of one of my classes, take a screenshot and save it as *Lastname-Firstname*-vscode.png
 
 Environments serve as dedicated spaces where you can store distinct sets of packages tailored to individual research projects. For instance, suppose you are conducting a research project on social networks. In this case, you might only need packages related to social network analysis. On the other hand, if you are working on an artificial intelligence (AI) research project, it would necessitate a different set of packages, specifically those designed for AI tasks. By using separate environments for each project, you can manage your packages more efficiently, ensuring that each project has access to the specific tools it needs without any unnecessary extras. This approach also helps prevent potential conflicts between packages required for different projects.
 
