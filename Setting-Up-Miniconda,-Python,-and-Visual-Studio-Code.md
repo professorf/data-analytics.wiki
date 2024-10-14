@@ -14,7 +14,7 @@ We'll be installing a version of Conda called Miniconda, which starts with a min
 ![image](https://github.com/user-attachments/assets/d760b8a0-dc58-496b-84d3-5d4dae3aaf90)
 
 2. Click on the *graphical installer* appropriate for your operating system (Windows, macOS, or Linux), and follow all installation instructions. Successful installation will result in the ability to run the command line app, *Anaconda Prompt (miniconda3)*:
-![image-15](https://github.com/user-attachments/assets/5d88956d-b17d-4836-a08e-c74e1f171b56)
+![image](https://github.com/user-attachments/assets/d1dcb8ac-6251-4694-a64c-06c32152c6b9)
 
 Using the command line app can be cumbersome during development and analysis. Instead, we will use the Visual Studio Code integrated development environment (IDE) and perform any package management tasks within the IDE.
 
