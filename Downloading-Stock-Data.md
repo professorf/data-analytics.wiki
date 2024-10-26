@@ -20,7 +20,7 @@
 
 ![image](https://github.com/user-attachments/assets/325667db-e882-4382-9e7c-f350ea0eb275)
 
-6. Save as a .CSV file into your analytics folder:
+6. Save as a .CSV file into your analytics folder. If you have the option of saving in UTF-8 format, do that:
 
 ![image](https://github.com/user-attachments/assets/e3d273d8-7626-4a0c-a885-f4ffe58504c0)
 
