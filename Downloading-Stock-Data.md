@@ -1,4 +1,4 @@
-0. Find the stock symbols for at least two stocks. I'll use AMD (Advanced Micro Devices) and NVDA (Nvidia) in this example.
+0. Find the stock symbols for at least two stocks. I'll use `AMD` (Advanced Micro Devices) and `NVDA` (Nvidia), my two favorite AI stocks in this example.
 
 1. Browse to: https://finance.yahoo.com/quote/STOCKSYMBOL/history, e.g., https://finance.yahoo.com/quote/AMD/history:
 
