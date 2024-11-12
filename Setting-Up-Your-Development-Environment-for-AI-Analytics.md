@@ -21,9 +21,10 @@ https://pytorch.org/get-started/locally/
 
 And select the parameters that correspond to your computer capabilities. In the following example, we selected the Stable build, for the Linux operating system, using Conda as the package manager, and Python as the language. We assumed that the computer did not have an Nvidia graphics card so we selected CPU as the compute platform:
 
-![image-32](https://github.com/user-attachments/assets/3646a774-bb74-4277-81eb-daca3c007ff5)
+![image](https://github.com/user-attachments/assets/d00f3f8d-0374-4044-983e-bca0738d7af0)
 
-However, and this is very important, if you do have an Nvidia graphics card, you should select the highest version of CUDA supported by your card. The substantial increase in your AI, is very much worth it.
+
+However, and this is very important, **if you do have an Nvidia graphics card, you should select the highest version of CUDA supported by your card**. The substantial increase in speed for your AI, is very much worth it.
 
 Highlight, then copy and paste the text in the Run this Command box into your visual studio code terminal window to complete the installation:
 
