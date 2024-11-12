@@ -21,8 +21,7 @@ https://pytorch.org/get-started/locally/
 
 And select the parameters that correspond to your computer capabilities. In the following example, we selected the Stable build, for the Linux operating system, using Conda as the package manager, and Python as the language. We assumed that the computer did not have an Nvidia graphics card so we selected CPU as the compute platform:
 
-![image](https://github.com/user-attachments/assets/d00f3f8d-0374-4044-983e-bca0738d7af0)
-
+![image](https://github.com/user-attachments/assets/f362a89a-d140-4628-acb5-7ad5296e4f46)
 
 However, and this is very important, **if you do have an Nvidia graphics card, you should select the highest version of CUDA supported by your card**. The substantial increase in speed for your AI, is very much worth it.
 
