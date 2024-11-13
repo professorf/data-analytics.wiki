@@ -27,7 +27,7 @@ However, and this is very important, **if you do have an Nvidia graphics card, y
 
 Highlight, then copy and paste the text in the Run this Command box into your visual studio code terminal window to complete the installation:
 
-![image-33](https://github.com/user-attachments/assets/04a3500c-af91-4a39-9f73-cf3783458712)
+![image](https://github.com/user-attachments/assets/a9e7bbb9-a91e-4c43-abfc-b893a5363d3f)
 
 Next, install the transformers package from the conda-forge channel:
 
@@ -43,7 +43,7 @@ conda install -c conda-forge sentence-transformers
 
 At any point in time, if you want to know what version of a package you have do a `conda list`.  For example, to see what version of transformers, you would do:
 ``` bash
-(SLAM) professorf$ conda list transformers                                                                       
+(Analytics) professorf$ conda list transformers                                                                       
 # packages in environment at /home/professorf/miniconda3/envs/SLAM:                                                                               
 #
 # Name                    Version                   Build  Channel
