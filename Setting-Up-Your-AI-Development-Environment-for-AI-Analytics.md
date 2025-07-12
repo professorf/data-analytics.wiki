@@ -1,4 +1,4 @@
-## Steps for Setting Up Your HuggingFace Account
+## Part 1. Steps for Setting Up Your HuggingFace Account
 1. Goto [https://huggingface.co/](https://huggingface.co/) and create an account.
 <img alt="image" src="https://github.com/user-attachments/assets/5e59dd7a-1a6c-4ba5-8133-4d73182f6c1f" />
 <br><br>
@@ -21,9 +21,17 @@
 
 HUGGINGFACE_TOKEN = (pasted from huggingface) # PLEASE DON'T TYPE "PASTED FROM HUGGINGFACE" PLEASE. It should be hf_...etc
 ```
-## Steps for Setting Up your Development Environment for AI Analytics
+<hr>
+## Part 2. Steps for Setting Up your Development Environment for AI Analytics
 
 Doing AI analysis is most easily done in Visual Studio Code, using the Python programming language and the Conda package manager. 
+
+First, set up a new 'ai' conda environment
+
+``` bash
+conda create --name ai python=3.12
+conda activate ai
+```
 
 Many AI tools require the latest packages, which are available on conda-forge, versus the default channel. Execute the following code in a Visual Studio Code terminal window to get the latest packages:
 
