@@ -12,7 +12,7 @@ conda config --add channels nvidia
 conda config --add channels huggingface
 
 # Set channel_priority to strict
-conda config --set channel_priority strict
+# conda config --set channel_priority strict # Don't to this anymore
 ```
 
 To set up your analysis environment to use, first go to:
@@ -21,7 +21,7 @@ https://pytorch.org/get-started/locally/
 
 And select the parameters that correspond to your computer capabilities. In the following example, we selected the Stable build, for the Linux operating system, using Conda as the package manager, and Python as the language. We assumed that the computer did not have an Nvidia graphics card so we selected CPU as the compute platform:
 
-![image](https://github.com/user-attachments/assets/f362a89a-d140-4628-acb5-7ad5296e4f46)
+<img width="1150" height="384" alt="image" src="https://github.com/user-attachments/assets/bf8de486-6d1d-4faa-9adf-b361f444abdb" />
 
 However, and this is very important, **if you do have an Nvidia graphics card, you should select the highest version of CUDA supported by your card**. The substantial increase in speed for your AI, is very much worth it.
 
