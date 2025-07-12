@@ -1,4 +1,26 @@
+## Steps for Setting Up Your HuggingFace Account
+1. Goto [https://huggingface.co/](https://huggingface.co/) and create an account.
+<img alt="image" src="https://github.com/user-attachments/assets/5e59dd7a-1a6c-4ba5-8133-4d73182f6c1f" />
+<br><br>
+2. Click on: profile pic (upper right corner) > Settings > Access Tokens
+<img alt="image" src="https://github.com/user-attachments/assets/46f689f6-05c3-4564-9e0a-b28d58b754eb" />
+<br><br>
+3. Click on: Create new token > Read (blue button) > (In text field, enter a label, e.g., My AI Token)
+<img alt="image" src="https://github.com/user-attachments/assets/3240affb-2c33-4a8a-894b-a1005c7dc18f" />
+<br><br>
+4. Click on: Create token (button)
+<img alt="image" src="https://github.com/user-attachments/assets/6c0a639c-15be-451d-a3b8-88488b90bab0" />
+<br><br>
+5. **VERY IMPORTANT** Copy and Paste this token into your .env file, then click the Done button
+<img alt="image" src="https://github.com/user-attachments/assets/6a345e62-9352-4def-8175-24d9972affd9" />
+<br><br>
+6. Verify your .env file has the following line and then save:
 
+``` python
+... All your reddit tokens ...
+
+HUGGINGFACE_TOKEN = (pasted from huggingface) # PLEASE DON'T TYPE "PASTED FROM HUGGINGFACE" PLEASE. It should be hf_...etc
+```
 ## Steps for Setting Up your Development Environment for AI Analytics
 
 Doing AI analysis is most easily done in Visual Studio Code, using the Python programming language and the Conda package manager. 
@@ -21,7 +43,7 @@ https://pytorch.org/get-started/locally/
 
 And select the parameters that correspond to your computer capabilities. In the following example, we selected the Stable build, for the Linux operating system, using Conda as the package manager, and Python as the language. We assumed that the computer did not have an Nvidia graphics card so we selected CPU as the compute platform:
 
-<img width="1150" height="384" alt="image" src="https://github.com/user-attachments/assets/bf8de486-6d1d-4faa-9adf-b361f444abdb" />
+<img alt="image" src="https://github.com/user-attachments/assets/bf8de486-6d1d-4faa-9adf-b361f444abdb" />
 
 However, and this is very important, **if you do have an Nvidia graphics card, you should select the highest version of CUDA supported by your card**. The substantial increase in speed for your AI, is very much worth it.
 
