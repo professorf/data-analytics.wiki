@@ -57,7 +57,9 @@ However, and this is very important, **if you do have an Nvidia graphics card, y
 
 Highlight, then copy and paste the text in the Run this Command box into your visual studio code terminal window to complete the installation:
 
-![image](https://github.com/user-attachments/assets/a9e7bbb9-a91e-4c43-abfc-b893a5363d3f)
+``` bash
+pip3 install torch torchvision torchaudio
+```
 
 Next, install the transformers package from the conda-forge channel:
 
